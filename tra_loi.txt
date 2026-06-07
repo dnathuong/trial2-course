@@ -1,0 +1,5 @@
+1. Email:
+git config --global user.email "<email>"
+2. Name
+git config --global user.name "<name>"
+git config user.name "<name>"

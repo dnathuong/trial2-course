@@ -1,0 +1,10 @@
+1.
+git init: khởi tạo project được quản lý bởi git
+git add <file_name>: thêm file cụ thể từ vùng working directory vào vùng staging
+git add .: đưa toàn bộ file từ vùng working directory sang vùng staging
+git commit -m"<message>": tạo 1 commit mới với nội dung <message>
+
+2.
+working directory: file2, file3
+staging: null
+repository: file1
